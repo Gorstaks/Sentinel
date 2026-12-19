@@ -4,7 +4,7 @@ rem Builds releases\<VERSION>\Sentinel.exe (C# 5, .NET Framework 4.8, x64): one 
 rem embedded as a resource named modules/<Name>/<file>. Sentinel unpacks them to %ProgramFiles%\Sentinel\modules.
 rem Modules live in modules\<Name>\<Name>.exe (+ sentinel.ini). To add one, put its folder there and rebuild.
 rem To release a new version, change VERSION here and AssemblyVersion in Program.cs.
-set VERSION=0.0.1
+set VERSION=0.0.2
 set CSC=%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe
 if not exist "%CSC%" (echo csc.exe not found & exit /b 1)
 cd /d "%~dp0"

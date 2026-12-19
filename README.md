@@ -1,4 +1,8 @@
 # Sentinel
+
+The bundled ScriptKiddieShield applies machine-wide rules to listed script
+types, including CommonJS and JavaScript modules. Installers and maintenance
+that use scripts may be interrupted. Interpreter monitoring is best-effort.
 One exe, one process. Sentinel installs every module under `modules\` and runs them inside a single `Sentinel.exe` process, one Windows service per module. Task Manager shows one Sentinel process; expanding it lists the module services ("Sentinel: NanoAV", "Sentinel: ScriptKiddieShield", "Sentinel: PasswordRotator").
 
 C# 5, .NET Framework 4.8, x64, built with `csc.exe`.

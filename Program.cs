@@ -11,8 +11,8 @@ using System.Windows.Forms;
 [assembly: AssemblyTitle("Sentinel")]
 [assembly: AssemblyProduct("Sentinel")]
 [assembly: AssemblyDescription("Runs NanoAV, ScriptKiddieShield, PasswordRotator and future modules under one service")]
-[assembly: AssemblyVersion("0.0.1.0")]
-[assembly: AssemblyFileVersion("0.0.1.0")]
+[assembly: AssemblyVersion("0.0.2.0")]
+[assembly: AssemblyFileVersion("0.0.2.0")]
 
 namespace Sentinel
 {
